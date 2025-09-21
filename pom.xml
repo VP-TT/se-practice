@@ -4,8 +4,9 @@
 
   <groupId>as</groupId>
   <artifactId>CampusMgmtSyatem</artifactId>
+  <version>1.0.0</version>
 
-  <packing>jar</packing>
+  <packaging>jar</packaging>
 
   <name>JPROJECT</name>
   <url>local:host:8080/FoodSystem</url>
@@ -17,10 +18,17 @@
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
-      <artifactId>as</artifactId>
+      <artifactId>junit</artifactId>
       <version>3.8.1</version>
       <scope>test</scope>
     </dependency>
+    <dependency>
+  <groupId>javax.servlet</groupId>
+  <artifactId>javax.servlet-api</artifactId>
+  <version>3.1.0</version>
+  <scope>provided</scope>
+</dependency>
+
   </dependencies>
   <build>
     <plugins>
@@ -33,6 +41,6 @@
         </configuration>
       </plugin>
     </plugins>
-    <finalName>Food-system-xyz>/FinalName>
+    <finalName>Food-system-xyz</finalName>
   </build>
 </project>
